@@ -1,0 +1,109 @@
+{
+  "theme": "light",
+  "archetype": "4 (Swiss & High-Contrast / Editorial Ivy League)",
+  "vibe": "Minimalist, authoritative, highly professional, academic excellence",
+  "typography": {
+    "fonts": {
+      "heading": "Playfair Display",
+      "body": "Inter",
+      "mono": "JetBrains Mono"
+    },
+    "scales": {
+      "h1": "text-5xl sm:text-6xl tracking-tight leading-none",
+      "h2": "text-3xl sm:text-4xl tracking-tight leading-snug",
+      "h3": "text-2xl tracking-tight",
+      "body": "text-base leading-relaxed text-slate-600",
+      "small": "text-sm tracking-wide uppercase text-slate-500 font-semibold"
+    },
+    "pairing_rules": "Use Playfair Display for all main headings (H1, H2) to evoke an Ivy League academic feel. Use Inter for body copy, project descriptions, and UI elements (buttons, nav) for clean tech readability. Never use Playfair Display for small UI text."
+  },
+  "colors": {
+    "background": {
+      "primary": "#FFFFFF",
+      "secondary": "#F8FAFC"
+    },
+    "text": {
+      "primary": "#0F172A",
+      "secondary": "#475569",
+      "muted": "#94A3B8"
+    },
+    "accent": {
+      "primary": "#1E3A8A",
+      "primary_hover": "#1E40AF",
+      "muted": "#DBEAFE"
+    },
+    "border": {
+      "subtle": "#F1F5F9",
+      "default": "#E2E8F0"
+    }
+  },
+  "layout_and_spacing": {
+    "spacing_scale": "Generous. Use py-24 or py-32 for section padding to allow content to breathe. Use gap-8 or gap-12 in grids.",
+    "container": "max-w-7xl mx-auto px-6 sm:px-12",
+    "grid_strategy": "The 'Bento' Protocol. Asymmetrical grids for the projects section (e.g. col-span-8 and col-span-4). Strict hierarchical list for the timeline.",
+    "border_radius": "rounded-none or rounded-sm. Keep it sharp and editorial. Max 4px border radius for cards."
+  },
+  "components_strategy": {
+    "hero": {
+      "layout": "Left-aligned content with a subtle right-side architectural visual or clean whitespace. No heavy gradients.",
+      "ctas": "Primary CTA: Solid background #1E3A8A, text-white, sharp corners. Secondary: Outline only, border-#E2E8F0."
+    },
+    "navbar": {
+      "style": "Sticky, glassmorphism (backdrop-blur-xl bg-white/70), thin bottom border (border-slate-200), minimal nav links on the right."
+    },
+    "skills": {
+      "style": "No progress bars. Use an editorial grid of text lists, or clean minimalist tags (border-slate-200, bg-white, text-slate-700) with generous internal padding (px-4 py-2)."
+    },
+    "projects": {
+      "style": "Editorial cards. Large high-quality image on top (max-h-80 object-cover), sharp borders, typography-focused title and description below. Use CSS grid to offset cards slightly for a magazine layout feel."
+    },
+    "experience": {
+      "style": "Vertical timeline. A single thin 1px border-l-slate-200. Timeline nodes should be small pure white circles with a #1E3A8A 2px border."
+    },
+    "achievements": {
+      "style": "Clean list with serif numbers and bold sans-serif titles. Generous spacing between items."
+    },
+    "contact": {
+      "style": "Minimalist form using Shadcn components (customized to be sharp, no heavy shadows). Inputs should have border-b only or very subtle full borders."
+    }
+  },
+  "interactions_and_motion": {
+    "transitions": "Smooth and subtle. Use transition-all duration-300 ease-out.",
+    "hover_states": "Links: Underline animation or slight color shift. Cards: Slight -translate-y-1 lift with shadow-md. No bouncy or excessive animations."
+  },
+  "media": {
+    "image_urls": {
+      "profile": {
+        "url": "https://images.unsplash.com/photo-1573166475912-1ed8b4f093d2?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1NTJ8MHwxfHNlYXJjaHwxfHxwcm9mZXNzaW9uYWwlMjBpbmRpYW4lMjB3b21hbiUyMHRlY2glMjBwb3J0cmFpdCUyMGJyaWdodHxlbnwwfHx8fDE3NzY1OTczOTZ8MA&ixlib=rb-4.1.0&q=85",
+        "description": "Professional tech portrait for the About section"
+      },
+      "hero_background": {
+        "url": "https://images.unsplash.com/photo-1622255741798-2e31d3cc616d?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2OTV8MHwxfHNlYXJjaHwxfHxtaW5pbWFsaXN0JTIwYXJjaGl0ZWN0dXJlJTIwYmFja2dyb3VuZCUyMHdoaXRlfGVufDB8fHx8MTc3NjU5NzQwN3ww&ixlib=rb-4.1.0&q=85",
+        "description": "Subtle minimalist white architectural background for the hero section (set opacity low or use as a split-screen aesthetic)"
+      },
+      "project_solo_connect": {
+        "url": "https://images.unsplash.com/photo-1604357209793-fca5dca89f97?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1NzV8MHwxfHNlYXJjaHwxfHxtaW5pbWFsJTIwbWFwJTIwcGhvbmUlMjBhcHB8ZW58MHx8fHwxNzc2NTk3NDA3fDA&ixlib=rb-4.1.0&q=85",
+        "description": "Travel App visual representation"
+      },
+      "project_smart_home": {
+        "url": "https://images.unsplash.com/photo-1650682009477-52fd77302b78?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDQ2NDJ8MHwxfHNlYXJjaHwxfHxzbWFydCUyMGhvbWUlMjB0YWJsZXQlMjBkYXNoYm9hcmR8ZW58MHx8fHwxNzc2NTk3NDA4fDA&ixlib=rb-4.1.0&q=85",
+        "description": "Smart Home Security Dashboard visual representation"
+      },
+      "project_appointment": {
+        "url": "https://images.pexels.com/photos/5417838/pexels-photo-5417838.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "description": "Online Appointment System calendar visual representation"
+      }
+    }
+  },
+  "instructions_to_main_agent": [
+    "Strictly follow the light theme and minimalist Ivy League aesthetic.",
+    "Use Playfair Display for all major headings and Inter for body text.",
+    "Implement the skills section as a clean grid of tags or text, completely avoiding progress bars.",
+    "Build the experience timeline vertically using pure CSS borders and circular nodes.",
+    "Ensure generous whitespace throughout the design (py-24 or py-32 for sections).",
+    "Keep borders sharp (rounded-none or max rounded-sm).",
+    "All interactive elements MUST have data-testid attributes for testing.",
+    "Use the provided image URLs to ensure the design feels real and not templated. Do not use placeholder images.",
+    "For the dynamic projects and contact form, prepare the frontend structure properly to integrate with the MongoDB backend."
+  ]
+}
