@@ -25,11 +25,18 @@ export const Contact = () => {
       toast.success("Message sent. Thank you — I’ll be in touch shortly.");
       setForm({ name: "", email: "", message: "" });
     } catch (err) {
-      const detail =
-        err?.response?.data?.detail?.[0]?.msg ||
-        err?.response?.data?.detail ||
-        "Something went wrong. Please try again.";
-      toast.error(typeof detail === "string" ? detail : "Please check your input and try again.");
+      const rawDetail = err?.response?.data?.detail;
+      const firstErr = Array.isArray(rawDetail) ? rawDetail[0] : null;
+      let msg = "Something went wrong. Please try again.";
+      if (firstErr && typeof firstErr === "object") {
+        const loc = (firstErr.loc || []).join(".");
+        if (loc.includes("email")) msg = "Please enter a valid email address.";
+        else if (loc.includes("name")) msg = "Please enter your name.";
+        else if (loc.includes("message")) msg = "Please enter a message.";
+      } else if (typeof rawDetail === "string") {
+        msg = rawDetail;
+      }
+      toast.error(msg);
     } finally {
       setSubmitting(false);
     }
