@@ -1,4 +1,4 @@
-import { ABOUT, PROFILE_IMG } from "../lib/portfolioData";
+import { ABOUT } from "../lib/portfolioData";
 
 export const About = () => {
   return (
@@ -15,13 +15,14 @@ export const About = () => {
           <h2 className="font-serif text-3xl sm:text-4xl tracking-tight leading-snug text-slate-900">
             A student engineer with a bias toward shipping.
           </h2>
-          <div className="mt-8 hidden lg:block">
-            <img
-              src={PROFILE_IMG}
-              alt="Bhumika Samarth"
-              data-testid="about-profile-image"
-              className="w-full h-[420px] object-cover"
-            />
+          <div className="mt-10 hidden lg:block">
+            <div className="w-12 h-px bg-slate-300 mb-5" />
+            <p className="font-mono text-xs tracking-widest uppercase text-slate-500">
+              Pune · Maharashtra · India
+            </p>
+            <p className="font-mono text-xs tracking-widest uppercase text-slate-500 mt-2">
+              Available for 2026 roles
+            </p>
           </div>
         </div>
 
@@ -53,14 +54,6 @@ export const About = () => {
                 </p>
               </div>
             ))}
-          </div>
-
-          <div className="mt-10 lg:hidden">
-            <img
-              src={PROFILE_IMG}
-              alt="Bhumika Samarth"
-              className="w-full h-80 object-cover"
-            />
           </div>
         </div>
       </div>
